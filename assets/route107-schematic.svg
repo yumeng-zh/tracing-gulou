@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">107 路 / Route 107 — selected stops and nearby places</title>
+  <desc id="desc">A schematic east–west route between Baishiqiao East and Dongzhimen Hub, passing Beihai North Gate, Di’anmen Outer, Gulou and Jiaodaokou East. Nearby places include the Zoo, Beihai Park, Shichahai, Drum Tower, Nanluoguxiang and Guijie. Not a scale map.</desc>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 H 0 V 60" fill="none" stroke="#d6d9d0" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#33453c" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="680" fill="#f3f0e7"/>
+  <rect width="1200" height="680" fill="url(#grid)" opacity=".75"/>
+  <path d="M 0 125 H 1200" stroke="#d5d6cc" stroke-width="2"/>
+  <rect x="35" y="30" width="95" height="75" rx="9" fill="#bd3f2e"/>
+  <text x="82" y="82" text-anchor="middle" fill="#fffaf0" font-size="46" font-weight="800" font-family="Arial, sans-serif">107</text>
+  <text x="155" y="61" fill="#1c3c35" font-size="30" font-weight="750" font-family="Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif">107 路 · Route 107</text>
+  <text x="156" y="96" fill="#526158" font-size="17" font-family="Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif">白石桥东 Baishiqiao East  ↔  东直门枢纽站 Dongzhimen Hub</text>
+  <text x="1163" y="58" text-anchor="end" fill="#637168" font-size="14" letter-spacing="1.5" font-family="Arial, sans-serif">SELECTED STOPS + NEARBY PLACES</text>
+
+  <!-- A cross-city sequence, with the Central Axis crossing made explicit. -->
+  <path d="M 770 137 V 476" stroke="#748d7b" stroke-width="3" stroke-dasharray="8 9" opacity=".7"/>
+  <text x="782" y="459" fill="#506e5b" font-size="14" font-weight="700" font-family="Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif">北京中轴线</text>
+  <text x="782" y="478" fill="#687b6b" font-size="12" font-family="Arial, sans-serif">CENTRAL AXIS</text>
+  <path d="M 76 394 H 655 Q 685 394 711 374 L 770 320 H 1125" fill="none" stroke="#f8f3e7" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 76 394 H 655 Q 685 394 711 374 L 770 320 H 1125" fill="none" stroke="#bb4432" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#fffaf2" stroke="#a93629" stroke-width="5">
+    <circle cx="76" cy="394" r="10"/><circle cx="220" cy="394" r="10"/>
+    <circle cx="378" cy="394" r="10"/><circle cx="557" cy="394" r="10"/>
+    <circle cx="711" cy="374" r="10"/><circle cx="770" cy="320" r="14"/>
+    <circle cx="894" cy="320" r="10"/><circle cx="1000" cy="320" r="10"/>
+    <circle cx="1125" cy="320" r="10"/>
+  </g>
+
+  <!-- Nearby destinations are deliberately distinct from the bus-stop dots. -->
+  <g stroke="#9aab98" stroke-width="2" fill="none">
+    <path d="M 220 382 V 267"/><path d="M 557 382 V 267"/>
+    <path d="M 687 367 V 267"/><path d="M 770 304 V 245"/>
+    <path d="M 1000 306 V 267"/><path d="M 1125 306 V 267"/>
+  </g>
+  <g font-family="Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" filter="url(#shadow)">
+    <g transform="translate(145 171)">
+      <rect width="150" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="16" y="37" fill="#234237" font-size="23" font-weight="700">北京动物园</text>
+      <text x="16" y="68" fill="#506258" font-size="16">Beijing Zoo</text>
+    </g>
+    <g transform="translate(484 171)">
+      <rect width="145" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="16" y="37" fill="#234237" font-size="23" font-weight="700">北海公园</text>
+      <text x="16" y="68" fill="#506258" font-size="16">Beihai Park</text>
+    </g>
+    <g transform="translate(638 171)">
+      <rect width="128" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="15" y="37" fill="#234237" font-size="23" font-weight="700">什刹海</text>
+      <text x="15" y="68" fill="#506258" font-size="16">Shichahai</text>
+    </g>
+    <g transform="translate(795 151)">
+      <rect width="133" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="15" y="37" fill="#234237" font-size="23" font-weight="700">鼓楼</text>
+      <text x="15" y="68" fill="#506258" font-size="16">Drum Tower</text>
+    </g>
+    <g transform="translate(930 171)">
+      <rect width="157" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="14" y="37" fill="#234237" font-size="22" font-weight="700">南锣鼓巷</text>
+      <text x="14" y="68" fill="#506258" font-size="15">Nanluoguxiang</text>
+    </g>
+    <g transform="translate(1090 171)">
+      <rect width="86" height="96" rx="9" fill="#fffdf7" stroke="#cbd4c8"/>
+      <text x="13" y="37" fill="#234237" font-size="22" font-weight="700">簋街</text>
+      <text x="13" y="68" fill="#506258" font-size="15">Guijie</text>
+    </g>
+  </g>
+
+  <rect x="35" y="503" width="1130" height="141" rx="10" fill="#e7e8dc" stroke="#d0d5ca"/>
+  <text x="55" y="529" fill="#506258" font-size="14" font-weight="700" letter-spacing="1.2" font-family="Arial, 'PingFang SC', sans-serif">部分站点 · SELECTED STOPS · WEST → EAST</text>
+  <g fill="#203f35" font-family="Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="650">
+    <text x="55" y="567">白石桥东</text><text x="225" y="567">动物园</text><text x="386" y="567">北京展览馆</text><text x="592" y="567">北海北门</text><text x="784" y="567">地安门外</text><text x="977" y="567">鼓楼</text>
+    <text x="55" y="612">宝钞胡同</text><text x="225" y="612">交道口东</text><text x="386" y="612">东直门枢纽站</text>
+  </g>
+  <g fill="#698073" font-family="Arial, sans-serif" font-size="12">
+    <text x="55" y="585">Baishiqiao East</text><text x="225" y="585">Zoo</text><text x="386" y="585">Exhibition Center</text><text x="592" y="585">Beihai North Gate</text><text x="784" y="585">Di'anmen Outer</text><text x="977" y="585">Gulou</text>
+    <text x="55" y="630">Baochao Hutong</text><text x="225" y="630">Jiaodaokou East</text><text x="386" y="630">Dongzhimen Hub</text>
+  </g>
+  <text x="1142" y="624" text-anchor="end" fill="#6b796e" font-size="11" font-family="Arial, sans-serif">● ROUTE 107  ·  □ NEARBY PLACE  ·  NOT TO SCALE</text>
+</svg>
